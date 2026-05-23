@@ -122,14 +122,14 @@ export default function Chat() {
                         );
                     })}
                     {sending && (
-                        <View key="" style={{ flexDirection: 'row', marginVertical: 12, gap: 8 }}>
-                            <DotIndicator size={5} color="#999" count={3} />
+                        <View key="sending-container" style={{ flexDirection: 'row', marginVertical: 12, gap: 8 }}>
+                            <DotIndicator key="sending-dots" size={5} color="#999" count={3} />
                         </View>
                     )}
                     {error && <Text style={{ color: 'red' }}>{error}</Text>}
                 </ScrollView>
 
-                <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 10, padding:24}}>
+                <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 10, paddingHorizontal:24}}>
                     <TextInput
                         value={input}
                         onChangeText={setInput}
